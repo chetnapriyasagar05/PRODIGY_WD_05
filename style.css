@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #243b55;
+    margin-bottom: 20px;
+}
+
+.search {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    width: 65%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background: #243b55;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #416b99;
+}
+
+.location-btn {
+    margin-top: 15px;
+}
+
+#weather {
+    margin-top: 30px;
+    line-height: 2;
+}
+
+#temp {
+    font-size: 40px;
+    color: #243b55;
+}
+
+#error {
+    color: red;
+    margin-top: 15px;
+}
